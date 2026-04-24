@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Robotaxi Tracker uses your location to show where you are on the map relative to robotaxi service areas.</string>
+	<key>RT_API_BASE_URL</key>
+	<string>https://example.com</string>
+	<key>RT_APP_GROUP_ID</key>
+	<string>group.com.example.RobotaxiTracker</string>
+	<key>RT_CONVEX_URL</key>
+	<string>https://your-convex-deployment.convex.cloud</string>
+	<key>RT_GOOGLE_CALLBACK_SCHEME</key>
+	<string>com.googleusercontent.apps.example</string>
+	<key>RT_GOOGLE_CLIENT_ID</key>
+	<string></string>
+	<key>RT_OAUTH_CALLBACK_SCHEME</key>
+	<string>robotaxitracker</string>
+	<key>RT_TWITTER_CLIENT_ID</key>
+	<string></string>
+	<key>RT_WAYMO_GOOGLE_CALLBACK_SCHEME</key>
+	<string>com.googleusercontent.apps.example-waymo</string>
+	<key>RT_WAYMO_GOOGLE_CLIENT_ID</key>
+	<string></string>
+	<key>RT_WAYMO_GOOGLE_SCOPE</key>
+	<string></string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string></string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>robotaxitracker</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.example</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.example-waymo</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
